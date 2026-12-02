@@ -7,27 +7,34 @@
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <header>
-    <h1>⚽ La Liga</h1>
+  <header class="cabecera">
     <nav>
       <a href="index.html">Inicio</a>
       <a href="equipos.html">Equipos</a>
-      <a href="partidos.html">Partidos</a>
+      <a href="partidos.html" class="activo">Partidos</a>
     </nav>
   </header>
+
   <main>
-    <h2>Resultados</h2>
-    <p><em>Datos de ejemplo, no son resultados reales.</em></p>
-    <table>
-      <thead><tr><th>Local</th><th>Resultado</th><th>Visitante</th></tr></thead>
-      <tbody>
-        <tr><td>FC Barcelona</td><td>2 - 1</td><td>Real Madrid</td></tr>
-        <tr><td>Atlético de Madrid</td><td>1 - 1</td><td>Athletic Club</td></tr>
-        <tr><td>Real Madrid</td><td>3 - 0</td><td>Athletic Club</td></tr>
-        <tr><td>Atlético de Madrid</td><td>0 - 2</td><td>FC Barcelona</td></tr>
-      </tbody>
-    </table>
+    <h1 class="titulo-pagina">Partidos</h1>
+    <!-- PARTE 2: tabla -->
+    <p class="aviso">Resultados de ejemplo, inventados para la práctica.</p>
+    <div class="tabla-caja">
+      <table>
+        <thead>
+          <tr><th>Jornada</th><th>Local</th><th>Resultado</th><th>Visitante</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>Real Madrid</td><td>2 - 1</td><td>Athletic Club</td></tr>
+          <tr><td>1</td><td>FC Barcelona</td><td>3 - 3</td><td>Atlético de Madrid</td></tr>
+          <tr><td>2</td><td>Atlético de Madrid</td><td>1 - 0</td><td>Real Madrid</td></tr>
+          <tr><td>2</td><td>Athletic Club</td><td>0 - 2</td><td>FC Barcelona</td></tr>
+        </tbody>
+      </table>
+    </div>
   </main>
-  <footer>Proyecto educativo · Git y GitHub</footer>
+
+  <footer>Proyecto de Git y GitHub · Escola Balmes · ASIX</footer>
+  <script src="js/script.js"></script>
 </body>
 </html>
